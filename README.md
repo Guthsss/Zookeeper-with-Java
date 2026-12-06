@@ -25,13 +25,13 @@ Digite um número para escolher o habitat. O programa mostra a ilustração corr
 No Windows, a partir da raiz do projeto:
 
 ```powershell
-.\gradlew.bat :Zookeeper_with_Java-task:run
+.\gradlew.bat :task:run
 ```
 
 No macOS ou Linux:
 
 ```sh
-./gradlew :Zookeeper_with_Java-task:run
+./gradlew :task:run
 ```
 
 Depois de iniciar, informe um número de `0` a `5` para ver um animal ou `exit` para encerrar.
@@ -41,14 +41,14 @@ Depois de iniciar, informe um número de `0` a `5` para ver um animal ou `exit` 
 Para executar os testes automatizados:
 
 ```powershell
-.\gradlew.bat :Zookeeper_with_Java-task:test
+.\gradlew.bat :task:test
 ```
 
-No macOS ou Linux, use `./gradlew :Zookeeper_with_Java-task:test`.
+No macOS ou Linux, use `./gradlew :task:test`.
 
 ## Estrutura
 
-- `Zookeeper with Java/task/src/Main.java`: código principal do aplicativo.
-- `Zookeeper with Java/task/test/ZookeeperTest.java`: testes do projeto.
+- `task/src/Main.java`: código principal do aplicativo.
+- `task/test/ZookeeperTest.java`: testes do projeto.
 - `build.gradle` e `settings.gradle`: configuração do build Gradle.
 - `gradle/wrapper/`: arquivos do Gradle Wrapper.
