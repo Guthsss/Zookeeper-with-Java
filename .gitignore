@@ -1,0 +1,15 @@
+# Gradle
+.gradle/
+**/build/
+
+# Java and IDE build output
+*.class
+**/out/
+
+# IDE settings
+.idea/
+*.iml
+
+# Operating system files
+.DS_Store
+Thumbs.db
